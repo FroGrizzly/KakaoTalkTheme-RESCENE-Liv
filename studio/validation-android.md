@@ -1,4 +1,4 @@
-# Android Theme Project Validation Report (v1.2.3)
+# Android Theme Project Validation Report (v1.2.4)
 
 - Format: `undefined`
 - Passed checks: **undefined**

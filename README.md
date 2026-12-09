@@ -3,16 +3,16 @@
 걸그룹 **리센느(RESCENE)** 멤버 **리브(Liv)**의 상징색(블랙)과 상징향(레드 로즈)을 바탕으로 [KakaoTalk Theme Studio](https://frogrizzly.github.io/KakaoTalkThemeStudio/)에서 제작한 카카오톡 iOS·Android 테마입니다.
 
 - 패키지 ID: `com.kakao.talk.theme.resceneliv`
-- 버전: `1.0.1` (`versionCode: 101`)
+- 버전: `1.1.0` (`versionCode: 110`)
 - 스타일: 다크 모드 (`Velvet Midnight & Red Rose`)
-- 검증 결과: iOS `.ktheme` 오류 0건 / 경고 0건 / 통과 55건 (`studio/validation-ios.md`), Android 프로젝트 오류 0건 / 경고 0건 (`studio/validation-android.md`)
+- 검증 결과: iOS `.ktheme` 오류 0건 / 경고 0건 / 통과 63건 (`studio/validation-ios.md`), Android 프로젝트 오류 0건 / 경고 0건 (`studio/validation-android.md`)
 - 바로 열기: **[스튜디오에서 실시간 미리보기 · 편집하기](https://frogrizzly.github.io/KakaoTalkThemeStudio/?repo=FroGrizzly/KakaoTalkTheme-RESCENE-Liv)** · **[검증기에서 열기](https://frogrizzly.github.io/KakaoTalkThemeStudio/?mode=validator&repo=FroGrizzly/KakaoTalkTheme-RESCENE-Liv)**
 
 ## 미리보기
 
-| 테마 아이콘 (`162×162`) | 기본 프로필 (`360×360`) | 대화방 배경 (`1125×2436`) | 암호 잠금화면 (`1125×2436`) | Android 스플래시 (`1080×1920`) |
-| :---: | :---: | :---: | :---: | :---: |
-| ![테마 아이콘](previews/theme-icon.png) | ![기본 프로필](previews/default-profile.png) | ![대화방 배경](previews/chat-bg.jpg) | ![암호 잠금화면](previews/passcode-bg.jpg) | ![Android 스플래시](previews/splash-android.jpg) |
+| 테마 아이콘 (`162×162`) | 기본 프로필 (`360×360`) | 메인 목록 배경 (`1125×2436`) | 대화방 배경 (`1125×2436`) | 암호 잠금화면 (`1125×2436`) | Android 스플래시 (`1080×1920`) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| ![테마 아이콘](previews/theme-icon.png) | ![기본 프로필](previews/default-profile.png) | ![메인 배경](previews/main-bg.jpg) | ![대화방 배경](previews/chat-bg.jpg) | ![암호 잠금화면](previews/passcode-bg.jpg) | ![Android 스플래시](previews/splash-android.jpg) |
 
 ## 설치 방법
 

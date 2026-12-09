@@ -1,7 +1,7 @@
 # RESCENE Liv · Velvet Rose (Android KakaoTalk Theme)
 
 - Package ID: `com.kakao.talk.theme.resceneliv`
-- Version: `1.0.1` (versionCode `101`)
+- Version: `1.1.0` (versionCode `110`)
 - Author: FroGrizzly (KakaoTalk Theme Studio)
 
 ## 빌드 방법

@@ -6,6 +6,7 @@
 - 버전: `1.0.0` (`versionCode: 100`)
 - 스타일: 다크 모드 (`Velvet Midnight & Red Rose`)
 - 검증 결과: iOS `.ktheme` 오류 0건 / 경고 0건 (`studio/validation-ios.md`), Android 프로젝트 오류 0건 / 경고 0건 (`studio/validation-android.md`)
+- 바로 열기: **[스튜디오에서 실시간 미리보기 · 편집하기](https://frogrizzly.github.io/KakaoTalkThemeStudio/?repo=FroGrizzly/KakaoTalkTheme-RESCENE-Liv)** · **[검증기에서 열기](https://frogrizzly.github.io/KakaoTalkThemeStudio/?mode=validator&repo=FroGrizzly/KakaoTalkTheme-RESCENE-Liv)**
 
 ## 미리보기
 

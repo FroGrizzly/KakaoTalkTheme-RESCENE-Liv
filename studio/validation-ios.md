@@ -1,13 +1,13 @@
 # KakaoTalk Theme Validation Report
 
 - **대상**: `rescene-liv.ktheme` (`ios-ktheme`)
-- **검사 시각**: 2026-12-09T07:48:53.318Z
+- **검사 시각**: 2026-12-09T08:39:38.014Z
 - **결과 요약**: 오류 0건 / 경고 0건 / 안내 4건 / 통과 65건
 
 ## 메타데이터
 - 이름: RESCENE Liv · Velvet Rose
 - ID: `com.kakao.talk.theme.resceneliv`
-- 버전: 1.2.1
+- 버전: 1.2.2
 - 제작자: FroGrizzly (KakaoTalk Theme Studio)
 
 ## 진단 상세

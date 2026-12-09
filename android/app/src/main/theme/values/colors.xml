@@ -17,12 +17,12 @@
     <color name="theme_maintab_icon_selected_color">#FF7597</color>
     <color name="theme_badge_background_color">#E11D48</color>
     <color name="theme_badge_text_color">#FFFFFF</color>
-    <color name="theme_chatroom_background_color">#0F1526</color>
+    <color name="theme_chatroom_background_color">#0B1020</color>
     <color name="theme_chatroom_date_color">#F8FAFC</color>
     <color name="theme_chatroom_unread_count_color">#FFA6BC</color>
     <color name="theme_chatroom_bubble_me_color">#BE123C</color>
     <color name="theme_chatroom_bubble_me_text_color">#FFFFFF</color>
-    <color name="theme_chatroom_bubble_you_color">#1F2A44</color>
+    <color name="theme_chatroom_bubble_you_color">#253352</color>
     <color name="theme_chatroom_bubble_you_text_color">#FFFFFF</color>
     <color name="theme_chatroom_input_bar_color">#0D101B</color>
     <color name="theme_chatroom_input_field_color">#1A2238</color>

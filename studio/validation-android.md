@@ -1,13 +1,9 @@
-# KakaoTalk Theme Validation Report
+# Android Theme Project Validation Report (v1.2.3)
 
-- **대상**: `rescene-liv-android.zip` (`android-project`)
-- **검사 시각**: 2026-12-09T08:39:38.210Z
-- **결과 요약**: 오류 0건 / 경고 0건 / 안내 0건 / 통과 8건
+- Format: `undefined`
+- Passed checks: **undefined**
+- Errors: **0**
+- Warnings: **0**
+- Infos: **0**
 
-## 메타데이터
-- 이름: RESCENE Liv · Velvet Rose
-- ID: `com.kakao.talk.theme.resceneliv`
-- 버전: 1.2.2
-
-## 진단 상세
-발견된 문제가 없습니다.
+No errors or warnings.

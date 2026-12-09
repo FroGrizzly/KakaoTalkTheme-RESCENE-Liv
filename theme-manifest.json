@@ -2,7 +2,14 @@
   "schemaVersion": 1,
   "name": "RESCENE Liv · Velvet Rose",
   "summary": "리센느(RESCENE) 리브의 상징색(블랙)과 상징향(레드 로즈)을 바탕으로 제작한 다크 카카오톡 테마",
-  "tags": ["RESCENE", "리센느", "Liv", "리브", "다크", "Velvet Rose"],
+  "tags": [
+    "RESCENE",
+    "리센느",
+    "Liv",
+    "리브",
+    "다크",
+    "Velvet Rose"
+  ],
   "kthemePath": "ios/rescene-liv.ktheme",
   "androidDir": "android",
   "androidSplashPath": "android/app/src/main/theme/drawable-xxhdpi/theme_splash_image.png",
@@ -13,5 +20,6 @@
     "passcode": "previews/passcode-bg.jpg",
     "splash": "previews/splash-android.jpg"
   },
-  "creditsPath": "CREDITS.md"
+  "creditsPath": "CREDITS.md",
+  "visibility": "public"
 }

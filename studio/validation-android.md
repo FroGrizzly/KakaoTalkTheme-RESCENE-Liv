@@ -1,9 +1,13 @@
-# Android Theme Project Validation Report (v1.2.4)
+# KakaoTalk Theme Validation Report
 
-- Format: `undefined`
-- Passed checks: **undefined**
-- Errors: **0**
-- Warnings: **0**
-- Infos: **0**
+- **대상**: `liv.zip` (`android-project`)
+- **검사 시각**: 2026-12-12T14:46:27.876Z
+- **결과 요약**: 오류 0건 / 경고 0건 / 안내 1건 / 통과 9건
 
-No errors or warnings.
+## 메타데이터
+- 이름: RESCENE Liv · Velvet Rose
+- ID: `com.kakao.talk.theme.resceneliv`
+- 버전: 1.2.5
+
+## 진단 상세
+- [INFO] **하단 탭바 이미지(theme_maintab_cell_image)는 26.9부터 쓰이지 않습니다**: 하단 탭바는 theme_navigationbar_background_color 색만 적용됩니다. 이미지는 무시됩니다.

@@ -2,12 +2,12 @@
   "meta": {
     "name": "RESCENE Liv · Velvet Rose",
     "themeId": "com.kakao.talk.theme.resceneliv",
-    "version": "1.2.2",
-    "versionCode": 120,
+    "version": "1.2.5",
+    "versionCode": 125,
     "author": "FroGrizzly (KakaoTalk Theme Studio)",
     "url": "https://github.com/FroGrizzly/KakaoTalkTheme-RESCENE-Liv",
     "styleMode": "dark",
-    "androidVersionCode": 122
+    "androidVersionCode": 125
   },
   "colors": {
     "headerBg": "#0D101B",
@@ -31,7 +31,7 @@
     "sendBubblePressedBg": "#9F1239",
     "sendBubbleText": "#FFFFFF",
     "receiveBubbleBg": "#253352",
-    "receiveBubblePressedBg": "#2E3E63",
+    "receiveBubblePressedBg": "#3E4E71",
     "receiveBubbleText": "#FFFFFF",
     "inputBarBg": "#0D101B",
     "inputFieldBg": "#1A2238",

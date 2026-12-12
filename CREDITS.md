@@ -1,6 +1,6 @@
 # 이미지 출처 및 라이선스 (Image Attribution)
 
-이 공개 저장소(`KakaoTalkTheme-RESCENE-Liv`, `v1.2.4`)는 리센느(RESCENE) 리브(Liv)의 Wikimedia Commons CC BY 원본 6종과, 오너가 직접 제공한 액션가면 안대 리브 사진 및 크레용 신짱 공식 포털 캐릭터 얼굴 원본을 비생성(결정적) 크롭·배경 제거·가독성 스크림으로 가공해 사용했습니다.
+이 공개 저장소(`KakaoTalkTheme-RESCENE-Liv`, `v1.2.5`)는 리센느(RESCENE) 리브(Liv)의 Wikimedia Commons CC BY 원본 6종과, 오너가 직접 제공한 액션가면 안대 리브 사진 및 크레용 신짱 공식 포털 캐릭터 얼굴 원본을 비생성(결정적) 크롭·배경 제거·가독성 스크림으로 가공해 사용했습니다.
 
 ## 1. File:RESCENE Liv 261103 (1).jpg
 - 저작자: Runtorescene

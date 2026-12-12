@@ -3,11 +3,11 @@
 걸그룹 **리센느(RESCENE)** 멤버 **리브(Liv)**의 상징색(블랙)과 상징향(레드 로즈)을 바탕으로 [KakaoTalk Theme Studio](https://frogrizzly.github.io/KakaoTalkThemeStudio/)에서 제작한 카카오톡 iOS·Android 공개 테마입니다.
 
 - 패키지 ID: `com.kakao.talk.theme.resceneliv`
-- 버전: `1.2.4` (`versionCode: 124`)
+- 버전: `1.2.5` (`versionCode: 125`)
 - 스타일: 다크 모드 (`Velvet Midnight & Red Rose`)
 - 비밀번호 잠금화면: 오너 제공 액션가면 안대 리브 사진 배경(`1170×1440` iOS 상단 패널 규격) + 공식 크레용 신짱 캐릭터 얼굴 도트 4종(미입력 흰둥이 → 입력 시 짱구) + iOS 키패드 눌림 하이라이트 (`passcodeKeypadPressed.png`)
 - 이미지 출처: Wikimedia Commons CC BY 6종 + 오너 제공 액션가면 리브 사진 + 크레용 신짱 공식 포털 캐릭터 원본 (`CREDITS.md` 참조)
-- 검증 결과: iOS `.ktheme` 오류 0건 / 경고 0건 / 통과 66건 (`studio/validation-ios.md`), Android 프로젝트 오류 0건 / 경고 0건 / 통과 8건 (`studio/validation-android.md`)
+- 검증 결과: iOS 83건, Android 9건, Studio 복원 25건 통과. 세 검사 모두 오류와 경고가 없습니다.
 - 바로 열기: **[스튜디오에서 실시간 미리보기 · 편집하기](https://frogrizzly.github.io/KakaoTalkThemeStudio/?repo=FroGrizzly/KakaoTalkTheme-RESCENE-Liv)** · **[검증기에서 열기](https://frogrizzly.github.io/KakaoTalkThemeStudio/?mode=validator&repo=FroGrizzly/KakaoTalkTheme-RESCENE-Liv)**
 
 ## 미리보기

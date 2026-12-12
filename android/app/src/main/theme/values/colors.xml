@@ -13,6 +13,7 @@
     <color name="theme_body_cell_border_color">#334166</color>
     <color name="theme_body_cell_pressed_color">#192136</color>
     <color name="theme_maintab_cell_color">#0D101B</color>
+    <color name="theme_navigationbar_background_color">#0D101B</color>
     <color name="theme_maintab_icon_normal_color">#AEB8D0</color>
     <color name="theme_maintab_icon_selected_color">#FF7597</color>
     <color name="theme_badge_background_color">#E11D48</color>
